@@ -1,3 +1,6 @@
+# Deel 1: 128108430
+# Deel 2: 511511116
+
 from collections import Counter
 
 with open("input.txt") as f:
